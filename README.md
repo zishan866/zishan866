@@ -6,7 +6,7 @@ I blend technical engineering experience (Python, SQL, React, Laravel) with hand
 🛠 Tech Stack: SQL, Python, Power BI, Advanced Excel, React, PHP
 📍 Location: Pune, Maharashtra
 
-📊 Featured Projects
+## 📊 Featured Projects
 [ShopNest Store Sales Dashboard](Link to repo): Power BI dashboard analyzing retail KPIs, profit margins, and customer demographics.
 
 [Relational Database Analysis](Link to repo): Advanced SQL queries (joins, aggregations) to extract targeted business datasets.
